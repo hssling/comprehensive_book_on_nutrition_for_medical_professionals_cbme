@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 c74b068e0a46e8ae8919268ba6eb05087a648392 Dr Siddalingaiah H S <hssling@community-medicine-cbme-textbook.com> 1759086489 +0530	branch: Created from HEAD
+c74b068e0a46e8ae8919268ba6eb05087a648392 7fe759543e81f4dc1aae3b86ad7ac17a8a1789da Dr Siddalingaiah H S <hssling@community-medicine-cbme-textbook.com> 1759086546 +0530	commit: Remove medical statistics content, prepare for diabetes training material
+7fe759543e81f4dc1aae3b86ad7ac17a8a1789da 3cae4a5511b219ffa2727242f2960a07497885e3 Dr Siddalingaiah H S <hssling@community-medicine-cbme-textbook.com> 1759086590 +0530	commit: Add diabetes CBME training material, README, streamlit app, CI/CD, and dependencies
